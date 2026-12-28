@@ -1,1 +1,2 @@
 SECRET_KEY=12345678
+KEY=dhbfdnnfnsakjf bnsdmfsdvkndvbngdkl;
